@@ -6,7 +6,7 @@ This tool is ideal for automating the creation of contracts, reports, invoices, 
 
 ---
 
-## � Features
+## 🚀 Features
 
 - Generate hundreds or thousands of Word documents in one run
 - Use Excel as the single source of truth for document data
@@ -16,7 +16,7 @@ This tool is ideal for automating the creation of contracts, reports, invoices, 
 
 ---
 
-## � How It Works
+## 🧠 How It Works
 
 1. Prepare a **Word template (.docx)** with placeholders (e.g. `{{ name }}`, `{{ date }}`)
 2. Create an **Excel file** where each row represents one document
@@ -25,7 +25,7 @@ This tool is ideal for automating the creation of contracts, reports, invoices, 
 
 ---
 
-## � Requirements
+## 📦 Requirements
 
 Install dependencies using `pip`:
 
